@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:textAlignment="center"
+    app:flow_horizontalAlign="center"
+    app:flow_verticalAlign="center"
+    tools:context=".MainActivity">
+
+    <LinearLayout
+        android:id="@+id/layout1"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/textTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/roboto_mono_thin"
+            android:gravity="center"
+            android:text="Magnetometr"
+            android:textColor="#F4F6F8"
+            android:textSize="48sp" />
+
+        <TextView
+            android:id="@+id/textFieldValue"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/roboto_mono"
+            android:gravity="center"
+            android:paddingTop="100dp"
+            android:text="0 µT"
+            android:textColor="#F4F6F8"
+            android:textSize="32sp" />
+
+        <TextView
+            android:id="@+id/textFieldInfo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/roboto_mono"
+            android:gravity="center"
+            android:paddingTop="250dp"
+            android:text="Stabilne pole"
+            android:textColor="#F4F6F8"
+            android:textSize="32sp" />
+
+        <TextView
+            android:id="@+id/textHelpInfo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/roboto_mono"
+            android:gravity="center"
+            android:paddingTop="150dp"
+            android:text="W celu zresetowania czujnika, wykonaj telefonem kilka razy ruch w kształcie ósemki."
+            android:textColor="#F4F6F8"
+            android:textSize="12sp" />
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>
