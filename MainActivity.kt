@@ -38,7 +38,7 @@ class MainActivity : AppCompatActivity(), SensorEventListener {
         magnetometer = sensorManager.getDefaultSensor(Sensor.TYPE_MAGNETIC_FIELD)
 
         if (magnetometer == null) {
-            textFieldInfo.text = "Brak czujnika pola magnetycznego w telefonie :("
+            textFieldInfo.text = getString(R.string.no_magnetometer)
         }
     }
 
@@ -70,15 +70,15 @@ class MainActivity : AppCompatActivity(), SensorEventListener {
         textFieldValue.text = String.format("%d µT", rounded)
 
         if(magnitude < 60) {
-            textFieldInfo.text = "Niskie pole"
+            textFieldInfo.text = getString(R.string.low_field)
             textFieldInfo.setTextColor(Color.parseColor("#08AA54"))
         }
         else if(magnitude < 100) {
-            textFieldInfo.text = "Podwyższone pole"
+            textFieldInfo.text = getString(R.string.elevated_field)
             textFieldInfo.setTextColor(Color.parseColor("#EEBD25"))
         }
         else if(magnitude >= 100) {
-            textFieldInfo.text = "Silne zakłócenie"
+            textFieldInfo.text = getString(R.string.strong_interference)
             textFieldInfo.setTextColor(Color.parseColor("#FF525D"))
         }
     }

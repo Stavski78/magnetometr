@@ -22,7 +22,7 @@
             android:layout_height="wrap_content"
             android:fontFamily="@font/roboto_mono_thin"
             android:gravity="center"
-            android:text="Magnetometr"
+            android:text="@string/app_title"
             android:textColor="#F4F6F8"
             android:textSize="48sp" />
 
@@ -44,7 +44,7 @@
             android:fontFamily="@font/roboto_mono"
             android:gravity="center"
             android:paddingTop="250dp"
-            android:text="Stabilne pole"
+            android:text="@string/stable_field"
             android:textColor="#F4F6F8"
             android:textSize="32sp" />
 
@@ -55,7 +55,7 @@
             android:fontFamily="@font/roboto_mono"
             android:gravity="center"
             android:paddingTop="150dp"
-            android:text="W celu zresetowania czujnika, wykonaj telefonem kilka razy ruch w kształcie ósemki."
+            android:text="@string/calibration_hint"
             android:textColor="#F4F6F8"
             android:textSize="12sp" />
     </LinearLayout>

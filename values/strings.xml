@@ -1,3 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Magnetometr</string>
+    <string name="app_name">Magnetometer</string>
+    <string name="app_title">Magnetometer</string>
+    <string name="stable_field">Stable field</string>
+    <string name="low_field">Low magnetic field</string>
+    <string name="elevated_field">Elevated magnetic field</string>
+    <string name="strong_interference">Strong interference</string>
+    <string name="no_magnetometer">This phone does not have a magnetic field sensor :(</string>
+    <string name="calibration_hint">To recalibrate the sensor, move your phone in a figure-eight pattern several times.</string>
 </resources>
