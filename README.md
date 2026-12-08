@@ -2,6 +2,8 @@
 
 A simple Android magnetometer app written in Kotlin.
 
+![1](https://i.postimg.cc/gcyF8ZBj/1000015538.jpg)
+
 ## Features
 
 - Reads magnetic field data from the phone's magnetometer.
